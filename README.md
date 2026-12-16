@@ -36,11 +36,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivraj-io&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
 </div>
 
-## 🏆 GitHub Trophies
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shivraj-io&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
-</div>
-
 ### ✍️ Random Dev Quote
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
@@ -48,5 +43,5 @@
 
 ---
 <div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=shivraj-io&icon=0&color=0" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=shivraj-io&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </div>
