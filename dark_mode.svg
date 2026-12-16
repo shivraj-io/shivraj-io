@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,'Courier New',monospace" width="1200px" height="530px" font-size="16px">
+<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,'Courier New',monospace" width="1200px" height="530px" font-size="16px">
 <style>
 .keyColor {fill: #ffa657;}
 .valueColor {fill: #a5d6ff;}
@@ -43,7 +42,7 @@ text, tspan {white-space: pre;}
   <tspan x="500" y="108" class="keyColor">Focus</tspan>: <tspan class="valueColor">Full Stack Web Development</tspan>
   <tspan x="500" y="131" class="keyColor">DSA</tspan>: <tspan class="valueColor">Intermediate in C++</tspan>
   <tspan x="500" y="154" class="keyColor">Goal</tspan>: <tspan class="valueColor">Collaborating on real-time projects</tspan>
-  <tspan x="500" y="177" class="keyColor">GitHub.Age</tspan>: <tspan id="age_data" class="valueColor">0 years, 0 months, 0 days</tspan>
+  <tspan x="500" y="177" class="keyColor">GitHub.Age</tspan>: <tspan id="age_data" class="valueColor">4 years, 7 months, 11 days</tspan>
   <tspan x="500" y="210" class="keyColor">Languages</tspan>.<tspan class="keyColor">Programming</tspan>: <tspan class="valueColor">C++, Python</tspan>
   <tspan x="500" y="233" class="keyColor">Languages</tspan>.<tspan class="keyColor">Web</tspan>: <tspan class="valueColor">HTML5, CSS3</tspan>
   <tspan x="500" y="266" class="keyColor">Contact</tspan>:
@@ -53,9 +52,9 @@ text, tspan {white-space: pre;}
   <tspan x="500" y="355" class="keyColor">Instagram</tspan>: <tspan class="valueColor">@shivraj._.banna_</tspan>
   <tspan x="500" y="388" class="keyColor">GitHub Stats</tspan>:
   <tspan x="500" y="408" class="commentColor">——————————————————————————————————————————————</tspan>
-  <tspan x="500" y="431" class="keyColor">Repos</tspan>: <tspan id="repo_data" class="valueColor">0</tspan> {<tspan class="keyColor">Contributed</tspan>: <tspan id="contrib_data" class="valueColor">0</tspan>} | <tspan class="keyColor">Stars</tspan>: <tspan id="star_data" class="valueColor">0</tspan>
-  <tspan x="500" y="454" class="keyColor">Commits</tspan>: <tspan id="commit_data" class="valueColor">0</tspan> | <tspan class="keyColor">Followers</tspan>: <tspan id="follower_data" class="valueColor">0</tspan>
-  <tspan x="500" y="477" class="keyColor">Lines of Code</tspan>: <tspan id="loc_total" class="valueColor">0</tspan> (<tspan id="loc_add" class="addColor">0++</tspan>, <tspan id="loc_del" class="delColor">0--</tspan>)
-  <tspan x="500" y="500" class="keyColor">Last Updated</tspan>: <tspan id="last_updated" class="commentColor">YYYY-MM-DD UTC</tspan>
+  <tspan x="500" y="431" class="keyColor">Repos</tspan>: <tspan id="repo_data" class="valueColor">31</tspan> {<tspan class="keyColor">Contributed</tspan>: <tspan id="contrib_data" class="valueColor">36</tspan>} | <tspan class="keyColor">Stars</tspan>: <tspan id="star_data" class="valueColor">0</tspan>
+  <tspan x="500" y="454" class="keyColor">Commits</tspan>: <tspan id="commit_data" class="valueColor">527</tspan> | <tspan class="keyColor">Followers</tspan>: <tspan id="follower_data" class="valueColor">3</tspan>
+  <tspan x="500" y="477" class="keyColor">Lines of Code</tspan>: <tspan id="loc_total" class="valueColor">4,190,441</tspan> (<tspan id="loc_add" class="addColor">5,168,920++</tspan>, <tspan id="loc_del" class="delColor">978,479--</tspan>)
+  <tspan x="500" y="500" class="keyColor">Last Updated</tspan>: <tspan id="last_updated" class="commentColor">2026-12-16 UTC</tspan>
 </text>
 </svg>
