@@ -1,8 +1,8 @@
 <div align="center">
-  <a href="https://github.com/shivrajsingh2806/shivrajsingh2806">
+  <a href="https://github.com/shivraj-io/shivraj-io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivrajsingh2806/shivrajsingh2806/main/dark_mode.svg">
-      <img alt="Shivraj's GitHub Profile" src="https://raw.githubusercontent.com/shivrajsingh2806/shivrajsingh2806/main/light_mode.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivraj-io/shivraj-io/main/dark_mode.svg">
+      <img alt="Shivraj's GitHub Profile" src="https://raw.githubusercontent.com/shivraj-io/shivraj-io/main/light_mode.svg">
     </picture>
   </a>
 </div>
@@ -28,16 +28,16 @@
 
 ## 📊 GitHub Stats & Streaks
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shivrajsingh2806&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shivraj-io&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivrajsingh2806&theme=dark&hide_border=false" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivraj-io&theme=dark&hide_border=false" alt="GitHub Streak" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivrajsingh2806&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivraj-io&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
 </div>
 
 ## 🏆 GitHub Trophies
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shivrajsingh2806&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=shivraj-io&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
 </div>
 
 ### ✍️ Random Dev Quote
@@ -47,5 +47,5 @@
 
 ---
 <div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=shivrajsingh2806&icon=0&color=0" alt="Profile Views" />
+  <img src="https://visitcount.itsvg.in/api?id=shivraj-io&icon=0&color=0" alt="Profile Views" />
 </div>

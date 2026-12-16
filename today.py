@@ -12,7 +12,7 @@ if not TOKEN:
     raise RuntimeError("Missing ACCESS_TOKEN or GITHUB_TOKEN environment variable.")
 
 HEADERS = {"authorization": f"token {TOKEN}"}
-USER_NAME = os.environ.get("USER_NAME", "shivrajsingh2806")
+USER_NAME = os.environ.get("USER_NAME", "shivraj-io")
 CACHE_COMMENT_LINES = 7
 
 
