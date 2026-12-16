@@ -14,6 +14,7 @@
 - 💻 Currently learning **Full Stack Web Development**
 - 🧠 Intermediate **DSA in C++**
 - 🤝 Looking to collaborate on **real-time projects**
+- ⏱️ GitHub Age: **<!-- GITHUB_AGE -->4 years, 7 months, 12 days<!-- /GITHUB_AGE -->** (since May 4, 2022)
 
 ## 🌐 Socials
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shivraj._.banna_)

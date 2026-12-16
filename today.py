@@ -1,6 +1,7 @@
 import datetime
 import hashlib
 import os
+import re
 import time
 from xml.dom import minidom
 
@@ -268,6 +269,23 @@ def update_svg(filename: str, values: dict[str, str]) -> None:
         f.write(svg.toxml("utf-8").decode("utf-8"))
 
 
+def update_readme(filename: str, age_data: str) -> None:
+    """Update the GitHub Age marker inside README.md."""
+    if not os.path.exists(filename):
+        return
+    with open(filename, "r", encoding="utf-8") as f:
+        content = f.read()
+    updated = re.sub(
+        r"<!-- GITHUB_AGE -->.*?<!-- /GITHUB_AGE -->",
+        f"<!-- GITHUB_AGE -->{age_data}<!-- /GITHUB_AGE -->",
+        content,
+        flags=re.DOTALL,
+    )
+    if updated != content:
+        with open(filename, "w", encoding="utf-8") as f:
+            f.write(updated)
+
+
 def main() -> None:
     start = time.perf_counter()
     owner_id, created_at, followers = user_getter(USER_NAME)
@@ -295,7 +313,8 @@ def main() -> None:
 
     update_svg("dark_mode.svg", values)
     update_svg("light_mode.svg", values)
-    print(f"Updated SVGs for {USER_NAME} in {time.perf_counter() - start:.2f}s")
+    update_readme("README.md", age_data)
+    print(f"Updated SVGs and README for {USER_NAME} in {time.perf_counter() - start:.2f}s")
 
 
 if __name__ == "__main__":
