@@ -42,7 +42,7 @@ text, tspan {white-space: pre;}
   <tspan x="500" y="108" class="keyColor">Degree</tspan>: <tspan class="valueColor">B.Tech Information Technology</tspan> <tspan class="commentColor">#2022-2026</tspan>
   <tspan x="500" y="131" class="keyColor">Focus</tspan>: <tspan class="valueColor">Full-Stack Systems, REST APIs, AI Apps</tspan>
   <tspan x="500" y="154" class="keyColor">Portfolio</tspan>: <tspan class="valueColor">shivraj-io.vercel.app</tspan>
-  <tspan x="500" y="177" class="keyColor">GitHub.Age</tspan>: <tspan id="age_data" class="valueColor">4 years, 7 months, 17 days</tspan>
+  <tspan x="500" y="177" class="keyColor">GitHub.Age</tspan>: <tspan id="age_data" class="valueColor">4 years, 7 months, 18 days</tspan>
   <tspan x="500" y="210" class="keyColor">Languages</tspan>: <tspan class="valueColor">JavaScript, C++, Python, SQL</tspan>
   <tspan x="500" y="233" class="keyColor">Stack</tspan>: <tspan class="valueColor">React, Node, Express, MongoDB, MySQL, AWS</tspan>
   <tspan x="500" y="266" class="keyColor">Contact</tspan>:
@@ -53,8 +53,8 @@ text, tspan {white-space: pre;}
   <tspan x="500" y="388" class="keyColor">GitHub Stats</tspan>:
   <tspan x="500" y="408" class="commentColor">——————————————————————————————————————————————</tspan>
   <tspan x="500" y="431" class="keyColor">Repos</tspan>: <tspan id="repo_data" class="valueColor">35</tspan> {<tspan class="keyColor">Contributed</tspan>: <tspan id="contrib_data" class="valueColor">40</tspan>} | <tspan class="keyColor">Stars</tspan>: <tspan id="star_data" class="valueColor">0</tspan>
-  <tspan x="500" y="454" class="keyColor">Commits</tspan>: <tspan id="commit_data" class="valueColor">572</tspan> | <tspan class="keyColor">Followers</tspan>: <tspan id="follower_data" class="valueColor">3</tspan>
-  <tspan x="500" y="477" class="keyColor">Lines of Code</tspan>: <tspan id="loc_total" class="valueColor">4,250,752</tspan> (<tspan id="loc_add" class="addColor">5,241,041++</tspan>, <tspan id="loc_del" class="delColor">990,289--</tspan>)
-  <tspan x="500" y="500" class="keyColor">Last Updated</tspan>: <tspan id="last_updated" class="commentColor">2026-12-22 UTC</tspan>
+  <tspan x="500" y="454" class="keyColor">Commits</tspan>: <tspan id="commit_data" class="valueColor">573</tspan> | <tspan class="keyColor">Followers</tspan>: <tspan id="follower_data" class="valueColor">3</tspan>
+  <tspan x="500" y="477" class="keyColor">Lines of Code</tspan>: <tspan id="loc_total" class="valueColor">4,250,752</tspan> (<tspan id="loc_add" class="addColor">5,241,053++</tspan>, <tspan id="loc_del" class="delColor">990,301--</tspan>)
+  <tspan x="500" y="500" class="keyColor">Last Updated</tspan>: <tspan id="last_updated" class="commentColor">2026-12-23 UTC</tspan>
 </text>
 </svg>
